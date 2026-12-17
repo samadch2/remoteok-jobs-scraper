@@ -6,7 +6,7 @@ A Python-based web scraping project built with **Playwright** to collect remote 
 
 This project automates the process of collecting remote job opportunities from RemoteOK. It extracts useful job information and saves it in a structured CSV file for easy analysis and research.
 
-!(remoteok.png)
+![RemoteOK Jobs Scraper](./remoteoky.png)
 
 ## ✨ Features
 
